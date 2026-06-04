@@ -1,0 +1,42 @@
+.testomonial-container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.testomonial-container article header p {
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 8px;
+}
+
+.testomonial-container article footer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+}
+
+.testomonial-container article footer img {
+    width: 86px;
+    height: 86px;
+}
+
+.testomonial-container article footer .profile-content h4 {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: var(--title-weigth);
+    margin: 0 0 8px;
+}
+
+.testomonial-container article footer .profile-content .rating .star {
+    font-size: 32px;
+    line-height: 32px;
+    color: var(--secondary-color);
+}
+
+@media screen and (min-width: 1440px) {
+    .testomonial-container {
+        flex-direction: row;
+    }
+}
